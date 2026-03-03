@@ -4,15 +4,20 @@ import { BASEMAPS, DEFAULT_BASEMAP_ID } from "./map/baseMaps.js";
 // 1) créer la map
 const map = createMap("map");
 
-// 2) récupérer l'entrée du basemap par défaut
-const basemapDef = BASEMAPS[DEFAULT_BASEMAP_ID];
+const layersById = {}
+const baseLayers = {}
 
-if (!basemapDef) {
-  throw new Error("BaseMap inconnue");
+Object.entries(BASEMAPS).forEach(([id, def]) => {
+  const layer = def.createLayer()
+  layersById[id] = layer
+  baseLayers[def.label] = layer
+})
+
+if(!layersById[DEFAULT_BASEMAP_ID]){
+  throw new Error("DEFAULT_BASEMAP_ID n'existe pas dans BASEMAPS")
 }
 
-// 3) créer le layer
-const basemapLayer = basemapDef.createLayer();
+layersById[DEFAULT_BASEMAP_ID].addTo(map)
 
-// 4) ajouter à la map
-basemapLayer.addTo(map);
+L.control.layers(baseLayers).addTo(map)
+

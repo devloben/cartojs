@@ -1,4 +1,14 @@
 export const BASEMAPS = {
+  otm: {
+    label: "OpenTopoMap",
+    createLayer: () => {
+      return L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+        minZoom: 5,
+        maxZoom: 17,
+        attribution: `&copy; <a href="https://opentopomap.org">OpenTopoMap</a> | &copy; <a href="http://viewfinderpanoramas.org">SRTM</a> | &copy; <a https://www.openstreetmap.org/copyright">OpenStreetMap</a>`,
+      });
+    },
+  },
   osm: {
     label: "OpenStreetMap",
     createLayer: () => {
@@ -10,14 +20,18 @@ export const BASEMAPS = {
       });
     },
   },
-  otm: {
-    label: "OpenTopoMap",
+  cosm: {
+    label: "CyclOSM",
     createLayer: () => {
-      return L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
-        minZoom: 5,
-        maxZoom: 17,
-        attribution: `&copy; <a href="https://opentopomap.org">OpenTopoMap</a> | &copy; <a href="http://viewfinderpanoramas.org">SRTM</a> | &copy; <a https://www.openstreetmap.org/copyright">OpenStreetMap</a>`,
-      });
+      return L.tileLayer(
+        "https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png",
+        {
+          minZoom: 7,
+          maxZoom: 20,
+          attribution:
+            '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+        },
+      );
     },
   },
 };

@@ -39,3 +39,9 @@ header {
   position: absolute;
   inset: 0;
 }
+
+/* Leaflet */
+
+.leaflet-top {
+   margin-top: 2rem;
+}
