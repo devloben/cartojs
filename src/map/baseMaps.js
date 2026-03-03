@@ -34,6 +34,37 @@ export const BASEMAPS = {
       );
     },
   },
+  scan25fr: {
+    label: "Scan25 FR",
+    createLayer: () => {
+      return L.tileLayer(
+        "https://data.geopf.fr/private/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.MAPS.SCAN25TOUR&STYLE=normal&FORMAT=image%2Fjpeg&TILEMATRIXSET=PM_6_16&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&apikey=ign_scan_ws",
+        {
+          minZoom: 7,
+          maxZoom: 16,
+          attribution: "© IGN-Scan25",
+        },
+      );
+    },
+  },
+  scan25es: {
+    label: "Scan25 ES",
+    createLayer: () => {
+      return L.tileLayer(
+        "https://www.ign.es/wmts/mapa-raster?" +
+          "SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0" +
+          "&STYLE=default&TILEMATRIXSET=GoogleMapsCompatible" +
+          "&FORMAT=image/jpeg" +
+          "&LAYER=MTN" +
+          "&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+        {
+          minZoom: 7,
+          maxZoom: 16,
+          attribution: "© Instituto Geográfico Nacional de España",
+        },
+      );
+    },
+  },
 };
 
 export const DEFAULT_BASEMAP_ID = "otm";
