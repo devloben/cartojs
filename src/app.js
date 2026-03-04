@@ -13,7 +13,7 @@ function assertAppPrerequisites(mapId) {
   }
 }
 
-function intitApp() {
+function initApp() {
   const mapId = "map";
   assertAppPrerequisites(mapId);
 
@@ -22,7 +22,7 @@ function intitApp() {
 }
 
 try {
-  intitApp();
+  initApp();
 } catch (error) {
   console.error("[App init error]", error);
 }
