@@ -6,7 +6,7 @@
   padding: 0;
 }
 
-:root{ --header-h: 2.5rem; }
+:root{ --header-h: 2rem; }
 
 .app {
   position: relative;
@@ -19,10 +19,10 @@
   pointer-events: none;
 }
 
-header {
+/* header {
   position: absolute;
   z-index: 1100;
-  background-color: rgba(50, 50, 50, 0.9);
+  background-color: rgba(255, 255, 255, 0.9);
   pointer-events: auto;
   width: 100%;
   height: var(--header-h);
@@ -30,8 +30,9 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 0 0.5rem;
-  color: white;
-}
+  color: rgb(0, 0, 0);
+  border-bottom: 1px solid #909090;
+} */
 
 .logo {
   font-size: medium;
