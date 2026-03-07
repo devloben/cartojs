@@ -62,5 +62,5 @@ export function addBasemapControl(map, basemapDefs, defaultId) {
   }
 
   layersById[defaultId].addTo(map);
-  L.control.layers(baseLayersByLabel).addTo(map);
+  //L.control.layers(baseLayersByLabel).addTo(map);
 }

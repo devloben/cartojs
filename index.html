@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CartoJS</title>
+    <script src="https://unpkg.com/lucide@0.395.0"></script>
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="./leaflet/leaflet.css" />
     <script src="./leaflet/leaflet.js"></script>
@@ -12,14 +13,24 @@
     <div class="app">
       <div id="map"></div>
       <div class="ui">
-        <!-- <header>
-          <div class="logo">cartoJ</div>
-          <nav>nav</nav>
-        </header> -->
+        <aside id="layer-panel" class="layer-panel" aria-hidden="true">
+          <div class="layer-panel__header">
+            <i data-lucide="layers-2"></i>Couches de carte
+          </div>
+          <div class="layer-panel__content">
+            <button id="layer-panel-close" type="button" aria-label="Fermer">
+              <i data-lucide="x"></i>
+            </button>
+            <p>Contenu à venir…</p>
+          </div>
+        </aside>
       </div>
     </div>
 
     <!-- Scripts -->
     <script type="module" src="src/app.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
   </body>
 </html>

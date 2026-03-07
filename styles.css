@@ -6,7 +6,9 @@
   padding: 0;
 }
 
-:root{ --header-h: 2rem; }
+:root {
+  --header-h: 2rem;
+}
 
 .app {
   position: relative;
@@ -19,20 +21,39 @@
   pointer-events: none;
 }
 
-/* header {
+.layer-panel {
   position: absolute;
-  z-index: 1100;
-  background-color: rgba(255, 255, 255, 0.9);
+  top: 0;
+  right: 0;
+  width: min(320px, 85vw);
+  height: calc(100dvh);
+  background: rgba(35, 35, 35, 0.96);
+  color: #fff;
+  transform: translateX(100%);
+  transition: transform 220ms ease;
   pointer-events: auto;
-  width: 100%;
-  height: var(--header-h);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 0.5rem;
-  color: rgb(0, 0, 0);
-  border-bottom: 1px solid #909090;
-} */
+  z-index: 1200;
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.layer-panel.is-open {
+  transform: translateX(0);
+}
+
+#layer-panel-close{
+  position:absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: none;
+  color: white;
+  border: none;
+  
+}
+
+.layer-toggle-btn.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
 
 .logo {
   font-size: medium;
@@ -43,8 +64,31 @@
   inset: 0;
 }
 
+/* Panel Control */
+.leaflet-control.layer-toggle-btn {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+
+  appearance: none;
+  -webkit-appearance: none;
+
+  background: rgba(27, 27, 27, 0.8);
+  color: #fff;
+  border: 0;
+  border-radius: 50%;
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  box-shadow: rgba(0, 0, 0, 0.50) 0px 3px 10px;
+  overflow: visible;
+}
+
+
 /* Leaflet */
 
 .leaflet-top {
-   margin-top: var(--header-h);
+  margin-top: var(--header-h);
 }
