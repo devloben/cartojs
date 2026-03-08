@@ -41,16 +41,15 @@
   transform: translateX(0);
 }
 
-#layer-panel-close{
-  position:absolute;
+#layer-panel-close {
+  position: absolute;
   top: 0.5rem;
   right: 0.5rem;
   background: none;
   color: white;
   border: none;
-  
 }
-.layer-panel-title{
+.layer-panel-title {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -61,9 +60,9 @@
   pointer-events: none;
 }
 
-#basemap-list{
-margin-top: 25px;
- line-height: 25px;
+#basemap-list {
+  margin-top: 25px;
+  line-height: 25px;
 }
 
 .logo {
@@ -93,10 +92,9 @@ margin-top: 25px;
   cursor: pointer;
   pointer-events: auto;
 
-  box-shadow: rgba(0, 0, 0, 0.50) 0px 3px 10px;
+  box-shadow: rgba(0, 0, 0, 0.5) 0px 3px 10px;
   overflow: visible;
 }
-
 
 /* Leaflet */
 

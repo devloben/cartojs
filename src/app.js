@@ -2,7 +2,7 @@ import { createMap } from "./map/createMap.js";
 import { BASEMAPS, DEFAULT_BASEMAP_ID } from "./map/baseMaps.js";
 //import { addBasemapControl } from "./map/addBasemapControl.js";
 import { addLayerPanelToggle } from "./map/addLayerPanelToggle.js";
-import { bindBasemapPanel } from "../bindBasemapPanel.js";
+import { bindBasemapPanel } from "./map/bindBasemapPanel.js";
 
 function assertAppPrerequisites(mapId) {
   if (!window.L) {
@@ -20,9 +20,9 @@ function initApp() {
   assertAppPrerequisites(mapId);
 
   const map = createMap(mapId);
-  addLayerPanelToggle(map)
+  addLayerPanelToggle(map);
   //addBasemapControl(map, BASEMAPS, DEFAULT_BASEMAP_ID);
-  bindBasemapPanel(map, BASEMAPS, DEFAULT_BASEMAP_ID)
+  bindBasemapPanel(map, BASEMAPS, DEFAULT_BASEMAP_ID);
 }
 
 try {
