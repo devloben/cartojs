@@ -14,15 +14,14 @@
       <div id="map"></div>
       <div class="ui">
         <aside id="layer-panel" class="layer-panel" aria-hidden="true">
-          <div class="layer-panel__header">
-            <i data-lucide="layers-2"></i>Couches de carte
+          <button id="layer-panel-close" type="button" aria-label="Fermer">
+            <i data-lucide="x"></i>
+          </button>
+          <div class="layer-panel-title">
+            <i data-lucide="layers-2"></i>
+            <h3>Couches de carte</h3>
           </div>
-          <div class="layer-panel__content">
-            <button id="layer-panel-close" type="button" aria-label="Fermer">
-              <i data-lucide="x"></i>
-            </button>
-            <p>Contenu à venir…</p>
-          </div>
+          <ul id="basemap-list"></ul>
         </aside>
       </div>
     </div>

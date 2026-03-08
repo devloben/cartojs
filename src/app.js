@@ -1,7 +1,8 @@
 import { createMap } from "./map/createMap.js";
 import { BASEMAPS, DEFAULT_BASEMAP_ID } from "./map/baseMaps.js";
-import { addBasemapControl } from "./map/addBasemapControl.js";
+//import { addBasemapControl } from "./map/addBasemapControl.js";
 import { addLayerPanelToggle } from "./map/addLayerPanelToggle.js";
+import { bindBasemapPanel } from "../bindBasemapPanel.js";
 
 function assertAppPrerequisites(mapId) {
   if (!window.L) {
@@ -20,7 +21,8 @@ function initApp() {
 
   const map = createMap(mapId);
   addLayerPanelToggle(map)
-  addBasemapControl(map, BASEMAPS, DEFAULT_BASEMAP_ID);
+  //addBasemapControl(map, BASEMAPS, DEFAULT_BASEMAP_ID);
+  bindBasemapPanel(map, BASEMAPS, DEFAULT_BASEMAP_ID)
 }
 
 try {
